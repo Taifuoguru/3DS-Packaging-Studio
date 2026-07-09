@@ -183,19 +183,6 @@ Use this when you have:
 
 This is the better path for projects that already use `makerom` in their build system.
 
-## Files You Should Not Commit
-
-Already covered by `.gitignore`:
-
-- `session.json`
-- `__pycache__/`
-- generated `*.cia`
-- generated `*.cxi`
-- generated `*.cix`
-- generated `*.smdh`
-- generated `*.bnr`
-- generated preview or resize images
-
 ## License
 
 This repository uses the `MIT` license for the UI code in this project.
