@@ -145,16 +145,6 @@ Links:
 - Getting started: [devkitPro Getting Started](https://devkitpro.org/wiki/Getting_Started)
 - Installer releases: [devkitPro installer releases](https://github.com/devkitPro/installer/releases)
 
-## Tool Discovery
-
-The app tries to detect tools from:
-
-- your system `PATH`
-- `C:\devkitPro\tools\bin`
-- `C:\Program Files\3DS Tools`
-- `C:\Program Files (x86)\HackingToolkit9DS`
-- `C:\3ds`
-
 You can also set every tool path manually from the UI.
 
 ## Supported Workflows
