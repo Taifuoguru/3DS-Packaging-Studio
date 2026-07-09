@@ -18,23 +18,6 @@ What is ready now:
 - session persistence
 - bilingual UI: Turkish and English
 
-What you should still add before your first public release page:
-
-- 2 or 3 screenshots of the UI
-- a short release note such as `v0.1.0-beta`
-- your GitHub repository URL in this README
-- optional sample project files or demo media
-
-## Suggested Name
-
-Recommended project name: `3DS Packaging Studio`
-
-Why this one:
-
-- it is clear
-- it is searchable
-- it tells people exactly what the tool does
-
 ## Requirements
 
 - Windows
