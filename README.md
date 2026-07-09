@@ -1,3 +1,4 @@
+
 # 3DS Packaging Studio
 
 `3DS Packaging Studio` is a Windows desktop UI for common Nintendo 3DS homebrew packaging tasks. It wraps community command-line tools so you can build `CXI` and `CIA` outputs, generate `SMDH` and `BNR` assets, resize images, and keep your last-used paths in one place.
@@ -172,6 +173,11 @@ Use this when you have:
 - optional `.bnr`
 
 This is the better path for projects that already use `makerom` in their build system.
+
+
+
+<img width="1214" height="922" alt="Ekran görüntüsü 2026-07-09 191549" src="https://github.com/user-attachments/assets/18f66d83-f7dc-47f6-91f3-248afee126a3" />
+
 
 ## License
 
